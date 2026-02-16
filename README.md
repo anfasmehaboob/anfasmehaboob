@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=anfasmehaboob&label=Profile%20views&color=0e75b6&style=flat" alt="anfasmehaboob" /> </p>
 
-### Full-Stack Developer 
+### Software Developer 
 
 I build scalable web applications with modern  technologies. Currently developing AI-powered Applications at Trojan Construction Group, focusing on creating efficient and user-friendly solutions.
 
