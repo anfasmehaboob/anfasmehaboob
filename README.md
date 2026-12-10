@@ -1,65 +1,69 @@
 # Hi 👋, I'm Anfas Mehaboob
 
-
-
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=anfasmehaboob&label=Profile%20views&color=0e75b6&style=flat" alt="anfasmehaboob" /> </p>
 
-### Fullstack Software Developer 
+### AI Full Stack Developer · Dubai, UAE
 
-I build scalable web applications with modern  technologies. Currently developing AI-powered Applications at Trojan Construction Group, focusing on creating efficient and user-friendly solutions.
+Full stack developer with 7 years of experience building scalable front-end and back-end solutions with React, Next.js and Node.js. I integrate AI tools such as Claude, GitHub Copilot and the OpenAI API to automate workflows and build intelligent, data-driven applications.
+
+Currently a Software Developer at **Suadeo**.
 
 ---
 
 ### 🚀 What I'm Working On
 
-- **AI-Powered Candidate Shortlisting System** - Automated recruitment pipeline using Azure Logic Apps and Node.js that extracts candidate information from recruiter emails, matches them against job descriptions, and identifies top candidates
-- **Intelligent Company Information Assistant** - Interactive AI avatar (HeyGen) powered by Azure LLM and NLP that answers company-related questions in real-time through text or voice, with live streaming responses
-- Expanding my expertise in Azure AI services, Logic Apps automation, and real-time streaming technologies
-
----
-
-### 💻 Technical Skills
-
-**Frontend:** React, React Native, TypeScript, Redux, Tailwind CSS, SASS, Bootstrap  
-**Backend:** Node.js, Django, GraphQL, PostgreSQL, MongoDB, MSSQL  
-**AI & Cloud:** Azure AI Services, Azure Logic Apps, LLM Integration, NLP, HeyGen Avatar API  
-**Tools & Platforms:** Git, Firebase, Jest, Postman, Figma, Linux, Babel  
-**Currently Exploring:**Advanced Node.js architecture,  Advanced Azure AI workflows
+- Plugins for the Suadeo SDS data platform, including real-time monitoring with React and REST APIs
+- An AI assistant that generates dashboards from natural language questions, with 66% faster generation through parallel processing
+- Role-based access control (RBAC) through the platform security API
 
 ---
 
 ### 🎯 Featured Projects
 
-**[AI Candidate Shortlisting System](#)** - Automated recruitment system that intelligently matches candidates with job requirements
-- **Tech Stack:** Node.js, Azure Logic Apps, Azure AI Services
-- **Key Feature:** Automated email parsing and AI-powered candidate-JD matching with ranking
+**[Enscale](https://enscale.app/)** - Scalable SaaS platform for customer engagement and e-commerce operations
+- **Tech:** Next.js, React, Shopify APIs
+- **Highlights:** AI-powered conversational commerce, omnichannel messaging, automated workflows
 
-**[Interactive Company AI Assistant](#)** - Real-time AI avatar that answers company information queries through voice and text
-- **Tech Stack:** Azure LLM, NLP, HeyGen Avatar API, Real-time Streaming
-- **Key Feature:** Live conversational AI with avatar interaction supporting both text and audio input
-
-
-👉 **View all projects:** [anfasmehaboob.com](https://www.anfasmehaboob.com/)
+**[RecruitMail](https://anfas-mehaboob-portfolio.vercel.app/works/recruitmail)** - AI recruitment assistant that automates candidate outreach emails
+- **Tech:** Azure Logic Apps, AI integration
 
 ---
 
-### 💬 About Me
+### 💻 Technical Skills
 
-I'm passionate about building web applications that make a difference. I love working with React and JavaScript, and I'm always exploring new technologies to expand my skill set. When I'm not coding, I enjoy learning about AI/ML integration in web applications and contributing to the developer community.
+**Languages & Frameworks:** JavaScript, TypeScript, React, React Native, Next.js, Node.js, Express, D3.js
 
-**Ask me about:** React, JavaScript, Node.js, building scalable web apps
+**UI & Design:** HTML5, CSS, Tailwind CSS, Bootstrap, Material UI, Shadcn UI, Ant Design, Figma
+
+**Databases:** PostgreSQL, MongoDB, Supabase
+
+**Cloud & DevOps:** AWS, Azure DevOps, Vercel, GitHub, GitLab, CI/CD pipelines
+
+**AI:** Claude Code, Claude, GitHub Copilot, OpenAI API, LLM integration, prompt engineering
+
+---
+
+### 🧭 Experience
+
+| Company | Role | Period |
+| --- | --- | --- |
+| Suadeo (Dubai, UAE) | Software Developer | 2026 - Present |
+| Trojan Construction Group (Abu Dhabi, UAE) | Software Developer | 2024 - 2026 |
+| Elogosoft Solutions (USA, Remote) | Software Developer | 2022 - 2024 |
+| Claysys Technologies (Kochi, India) | Software Developer | 2020 - 2022 |
+| Talrop Technologies (India) | Software Developer Intern | 2019 - 2020 |
+
+---
+
+### 🎓 Education
+
+- **Master of Computer Applications** - Bharathiar University (2020 - 2022)
+- **Bachelor of Computer Applications** - University of Calicut (2016 - 2019)
 
 ---
 
 ### 📫 Let's Connect
 
 - **Email:** anfas.mehaboob@gmail.com
-- **Portfolio:** [anfasmehaboob.com](https://www.anfasmehaboob.com/)
+- **Portfolio:** [anfas-mehaboob-portfolio.vercel.app](https://anfas-mehaboob-portfolio.vercel.app/)
 - **LinkedIn:** [linkedin.com/in/anfas-mehaboob](https://www.linkedin.com/in/anfas-mehaboob/)
-
----
-
-⭐️ From [anfasmehaboob](https://github.com/anfasmehaboob)
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://bulma.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/gilbarbara/logos/804dc257b59e144eaca5bc6ffd16949752c6f789/logos/bulma.svg" alt="bulma" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> </p>
