@@ -15,7 +15,6 @@ Currently a Software Developer at **Suadeo**.
 - Plugins for the Suadeo SDS data platform, including real-time monitoring with React and REST APIs
 - An AI assistant that generates dashboards from natural language questions, with 66% faster generation through parallel processing
 - Role-based access control (RBAC) through the platform security API
-- An iOS app that reads, splits and tracks expenses using Sarvam AI and Google Gemini, with MCP integration (personal project)
 
 ---
 
@@ -27,6 +26,10 @@ Currently a Software Developer at **Suadeo**.
 
 **[RecruitMail](https://anfas-mehaboob-portfolio.vercel.app/works/recruitmail)** - AI recruitment assistant that automates candidate outreach emails
 - **Tech:** Azure Logic Apps, AI integration
+
+**AI Expense Tracker (iOS)** - Personal project, coming soon
+- **Tech:** Sarvam AI, Google Gemini, MCP integration
+- **Highlights:** Reads, splits and tracks expenses
 
 ---
 
