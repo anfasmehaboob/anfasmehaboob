@@ -15,6 +15,7 @@ Currently a Software Developer at **Suadeo**.
 - Plugins for the Suadeo SDS data platform, including real-time monitoring with React and REST APIs
 - An AI assistant that generates dashboards from natural language questions, with 66% faster generation through parallel processing
 - Role-based access control (RBAC) through the platform security API
+- An iOS app that reads, splits and tracks expenses using Sarvam AI and Google Gemini, with MCP integration (personal project)
 
 ---
 
